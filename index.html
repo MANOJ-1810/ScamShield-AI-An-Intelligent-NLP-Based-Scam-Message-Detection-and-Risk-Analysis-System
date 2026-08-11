@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>ScamShield AI — Visual Identity & Product Mockups</title>
+<meta name="description" content="Visual identity and product mockup deck for ScamShield AI — an AI-powered message fraud detector. Ink-navy console, cyan signature, three-tier verdict system.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Cpath%20d='M16%202%20L27%206%20V13.5%20C27%2019.5%2022.5%2024.4%2016%2028%20C9.5%2024.4%205%2019.5%205%2013.5%20V6%20Z'%20fill='%230B1220'%20stroke='%233FD6C6'%20stroke-width='2.4'%20stroke-linejoin='round'/%3E%3Cpath%20d='M11.5%2015.2%20L14.8%2018.4%20L21%2011'%20fill='none'%20stroke='%233FD6C6'%20stroke-width='2.4'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ SVG SYMBOLS ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="shield-mark" viewBox="0 0 32 32">
+      <path class="s-outline" d="M16 2 L27 6 V13.5 C27 19.5 22.5 24.4 16 28 C9.5 24.4 5 19.5 5 13.5 V6 Z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+      <path class="s-check" d="M11.6 15.3 L14.9 18.6 L21 11.2" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="s-scan" d="M10.2 21.6 H21.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+    </symbol>
+    <symbol id="icon-scan" viewBox="0 0 20 20">
+      <path d="M3 7 V5.5 A2.5 2.5 0 0 1 5.5 3 H7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M13 3 H14.5 A2.5 2.5 0 0 1 17 5.5 V7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M17 13 V14.5 A2.5 2.5 0 0 1 14.5 17 H13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M7 17 H5.5 A2.5 2.5 0 0 1 3 14.5 V13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M3.5 10 H16.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-warn" viewBox="0 0 24 24">
+      <path d="M12 3.4 L21.5 19.6 H2.5 Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M12 9.5 V14.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="12" cy="17.4" r="1.1" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-check-c" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M8 12.2 L11 15.2 L16.2 9.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-circ-check" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="7.1" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M9.1 12.2 L11.3 14.4 L15 10.3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-trend-up" viewBox="0 0 16 16">
+      <path d="M3.5 12.5 L12.5 3.5 M6.5 3.5 H12.5 V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <rect x="7" y="2.8" width="10" height="18.4" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M10.8 18.4 H13.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-play" viewBox="0 0 20 20">
+      <path d="M7 5 L15 10 L7 15 Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-shield-ex" viewBox="0 0 24 24">
+      <path d="M12 2.4 L20 4.9 V11 C20 16.2 16.8 19.4 12 21.2 C7.2 19.4 4 16.2 4 11 V4.9 Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M12 8 V13" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="12" cy="16" r="1.15" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-gauge" viewBox="0 0 24 24">
+      <circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M12 13 L16 7.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="12" cy="13" r="1.1" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-list" viewBox="0 0 24 24">
+      <path d="M8 6 H20 M8 12 H20 M8 18 H20" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="4.4" cy="6" r="1.1" fill="currentColor"/>
+      <circle cx="4.4" cy="12" r="1.1" fill="currentColor"/>
+      <circle cx="4.4" cy="18" r="1.1" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#landing" aria-label="ScamShield AI home">
+      <svg class="brand-mark" aria-hidden="true"><use href="#shield-mark"/></svg>
+      <span class="brand-word">ScamShield<span class="ai">AI</span></span>
+    </a>
+    <nav class="tabs" aria-label="Mockup screens">
+      <a class="tab" data-target="foundations" href="#foundations">Foundations</a>
+      <a class="tab" data-target="landing" href="#landing">Landing</a>
+      <a class="tab" data-target="analyze" href="#analyze">Analyze</a>
+      <a class="tab" data-target="verdicts" href="#verdicts">Verdicts</a>
+      <a class="tab" data-target="dashboard" href="#dashboard">Dashboard</a>
+      <a class="tab" data-target="architecture" href="#architecture">Architecture</a>
+      <a class="tab" data-target="icon" href="#icon">App Icon</a>
+    </nav>
+    <button class="present-btn mono" id="present-btn" type="button" title="Presentation mode — pitch-deck ratios">
+      <svg class="present-btn-ico" aria-hidden="true"><use href="#icon-play"/></svg>
+      Present
+    </button>
+    <div class="nav-status" aria-hidden="true">
+      <span class="nav-dot"></span><span class="mono nav-clock">SYSTEM ONLINE</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ 01 FOUNDATIONS ============ -->
+<section id="foundations" class="sec">
+  <div class="sec-head">
+    <div class="eyebrow mono">01 / FOUNDATIONS</div>
+    <h1 class="sec-title">A calm, engineered identity</h1>
+    <p class="sec-sub">ScamShield AI protects ordinary people. The visual system borrows the authority of a bank security centre and the precision of a real-time monitoring console — vigilant, never alarming. One navy world, one cyan signature, three verdict colours that are <em>never</em> used decoratively.</p>
+  </div>
+
+  <div class="grid-2">
+    <!-- Logo lockup -->
+    <div class="card logo-card">
+      <div class="card-label mono">PRIMARY LOCKUP</div>
+      <div class="logo-preview">
+        <svg class="brand-mark lg" aria-hidden="true"><use href="#shield-mark"/></svg>
+        <span class="brand-word xl">ScamShield<span class="ai">AI</span></span>
+      </div>
+      <p class="caption">Geometric shield built from angular line segments — a check and a scan-line integrated <em>into</em> its centre, not layered on top. The cyan stroke is the only accent colour in the system.</p>
+    </div>
+
+    <!-- Typography specimen -->
+    <div class="card">
+      <div class="card-label mono">TYPOGRAPHY — THE HUMAN / MACHINE SPLIT</div>
+      <div class="type-row">
+        <span class="type-tag mono">DISPLAY · SPACE GROTESK</span>
+        <div class="type-sample display">Know in seconds.</div>
+      </div>
+      <div class="type-row">
+        <span class="type-tag mono">BODY · INTER</span>
+        <div class="type-sample body">Every verdict comes with a plain-language explanation, not just a label.</div>
+      </div>
+      <div class="type-row">
+        <span class="type-tag mono">DATA · JETBRAINS MONO</span>
+        <div class="type-sample data">94% RISK · 12:04:33 UTC · TF-IDF 0.87</div>
+      </div>
+      <p class="caption">One glance should tell you what is <span class="hl">human</span> (labels, buttons, explanations) and what is <span class="hl">machine</span> (scores, raw text, system state).</p>
+    </div>
+  </div>
+
+  <!-- Color system -->
+  <div class="card">
+    <div class="card-label mono">COLOR SYSTEM — INK-NAVY CONSOLE + VERDICT SEMANTICS</div>
+    <div class="swatch-grid">
+      <div class="swatch"><div class="swatch-block" style="--sw:#0B1220"></div><div class="swatch-name">Ink Navy 0</div><div class="swatch-hex mono">#0B1220</div><div class="swatch-use">deepest background</div></div>
+      <div class="swatch"><div class="swatch-block" style="--sw:#0F1A2B"></div><div class="swatch-name">Ink Navy 1</div><div class="swatch-hex mono">#0F1A2B</div><div class="swatch-use">console surface</div></div>
+      <div class="swatch"><div class="swatch-block" style="--sw:#141F33"></div><div class="swatch-name">Slate Panel</div><div class="swatch-hex mono">#141F33</div><div class="swatch-use">cards &amp; containers</div></div>
+      <div class="swatch"><div class="swatch-block" style="--sw:#182640"></div><div class="swatch-name">Slate Panel 2</div><div class="swatch-hex mono">#182640</div><div class="swatch-use">raised / hover</div></div>
+      <div class="swatch"><div class="swatch-block" style="--sw:#EDEEF0"></div><div class="swatch-name">Primary Text</div><div class="swatch-hex mono">#EDEEF0</div><div class="swatch-use">soft off-white</div></div>
+      <div class="swatch"><div class="swatch-block" style="--sw:#8792A2"></div><div class="swatch-name">Secondary</div><div class="swatch-hex mono">#8792A2</div><div class="swatch-use">labels &amp; captions</div></div>
+      <div class="swatch"><div class="swatch-block accent" style="--sw:#3FD6C6"></div><div class="swatch-name">Signature Cyan</div><div class="swatch-hex mono">#3FD6C6</div><div class="swatch-use">interactive · shield · scan</div></div>
+      <div class="swatch"><div class="swatch-block" style="--sw:#2E9B6B"></div><div class="swatch-name">Safe</div><div class="swatch-hex mono">#2E9B6B</div><div class="swatch-use">verdict only</div></div>
+      <div class="swatch"><div class="swatch-block" style="--sw:#E0A23B"></div><div class="swatch-name">Suspicious</div><div class="swatch-hex mono">#E0A23B</div><div class="swatch-use">verdict only</div></div>
+      <div class="swatch"><div class="swatch-block" style="--sw:#E15252"></div><div class="swatch-name">Scam</div><div class="swatch-hex mono">#E15252</div><div class="swatch-use">verdict only</div></div>
+    </div>
+  </div>
+
+  <!-- Verdict semantics -->
+  <div class="verdict-sem">
+    <div class="sem-card safe">
+      <svg class="sem-icon"><use href="#icon-check-c"/></svg>
+      <div class="sem-name">SAFE</div>
+      <div class="sem-desc">Calm emerald. Reassures without ceremony — the default, quiet state.</div>
+    </div>
+    <div class="sem-card warn">
+      <svg class="sem-icon"><use href="#icon-warn"/></svg>
+      <div class="sem-name">SUSPICIOUS</div>
+      <div class="sem-desc">Warm amber. Real but lower-confidence risk — proceed with care.</div>
+    </div>
+    <div class="sem-card scam">
+      <svg class="sem-icon"><use href="#icon-shield-ex"/></svg>
+      <div class="sem-name">SCAM</div>
+      <div class="sem-desc">Controlled coral-red. An alert, not a danger siren — protective, never aggressive.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 LANDING ============ -->
+<section id="landing" class="sec hero">
+  <div class="hero-vignette" aria-hidden="true"></div>
+  <svg id="packet-svg" class="packet-bg" viewBox="0 0 1000 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path class="packet-path" d="M -60 130 C 160 40, 330 220, 560 110 S 900 60, 1060 150" fill="none"/>
+    <path class="packet-path" d="M -40 330 C 200 240, 420 420, 640 300 S 940 240, 1060 340" fill="none"/>
+    <path class="packet-path" d="M 40 470 C 260 400, 520 540, 780 430 S 980 390, 1080 460" fill="none"/>
+  </svg>
+
+  <div class="hero-inner">
+    <div class="hero-badge mono">
+      <svg class="hero-badge-ico" aria-hidden="true"><use href="#icon-scan"/></svg>
+      AI-POWERED MESSAGE FRAUD DETECTION
+    </div>
+    <h1 class="hero-title">Know in seconds if a message<br>is <span class="accent">trying to scam you</span>.</h1>
+    <p class="hero-sub">AI-powered risk analysis for SMS, email, and chat — with a clear explanation for every verdict, not just a label.</p>
+
+    <div class="hero-cta">
+      <a class="btn-primary" href="#analyze">
+        <svg class="btn-ico" aria-hidden="true"><use href="#icon-scan"/></svg>
+        Analyze a message
+      </a>
+      <a class="btn-ghost" href="#verdicts">See how verdicts work</a>
+    </div>
+
+    <div class="phone-wrap">
+      <div class="floor-glow" aria-hidden="true"></div>
+      <div class="phone-glow" aria-hidden="true"></div>
+      <div class="phone">
+        <div class="phone-notch" aria-hidden="true"></div>
+        <div class="phone-screen">
+          <div class="phone-head">
+            <span class="phone-brand">
+              <svg class="brand-mark sm" aria-hidden="true"><use href="#shield-mark"/></svg>
+              ScamShield<span class="ai">AI</span>
+            </span>
+            <span class="mono live-chip"><span class="live-dot"></span>LIVE</span>
+          </div>
+          <div class="mini-panel">
+            <div class="phone-msg-wrap">
+              <div class="mono phone-msg-label">ANALYZED TEXT</div>
+              <div class="phone-msg mono">"Congratulations! You have won ₹25,00,000. Click this link immediately to claim your prize."</div>
+            </div>
+            <div class="mono eyebrow">ANALYSIS COMPLETE</div>
+            <div class="gauge mini scam" data-score="94">
+              <svg viewBox="0 0 200 200" class="gauge-svg" aria-hidden="true">
+                <circle class="gauge-track" cx="100" cy="100" r="78"/>
+                <circle class="gauge-fill" cx="100" cy="100" r="78"/>
+              </svg>
+              <div class="gauge-center">
+                <div class="gauge-num mono">0%</div>
+                <div class="gauge-cap">RISK SCORE</div>
+              </div>
+            </div>
+            <div class="verdict-hl scam">
+              <svg class="hl-icon" aria-hidden="true"><use href="#icon-shield-ex"/></svg>
+              <span class="verdict-label">SCAM DETECTED</span>
+            </div>
+            <ul class="warn-list scam">
+              <li><svg class="row-check" aria-hidden="true"><use href="#icon-circ-check"/></svg><span>Unrealistic reward</span></li>
+              <li><svg class="row-check" aria-hidden="true"><use href="#icon-circ-check"/></svg><span>Urgency detected</span></li>
+              <li><svg class="row-check" aria-hidden="true"><use href="#icon-circ-check"/></svg><span>Suspicious link</span></li>
+            </ul>
+            <div class="phone-consensus mono"><span>CONFIDENCE</span><span class="pc-val">0.94</span><span>· 412ms</span></div>
+          </div>
+          <div class="phone-foot mono">SCAMSHIELD AI · v2.4.1 · ENSEMBLE: 5 MODELS</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-pill mono">96.8% DETECTION ACCURACY</div>
+      <div class="stat-pill mono">5 ML MODELS COMPARED</div>
+      <div class="stat-pill mono">230 SCAMS BLOCKED / WK</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 ANALYZE ============ -->
+<section id="analyze" class="sec">
+  <div class="sec-head center">
+    <div class="eyebrow mono">03 / CORE INTERACTION</div>
+    <h2 class="sec-title">Paste a message. Get an answer.</h2>
+    <p class="sec-sub">One input, one button. The entire product promise: paste a message, understand the risk.</p>
+  </div>
+
+  <div class="analyze-card card">
+    <label class="input-label mono" for="msg-input">PASTE YOUR MESSAGE</label>
+    <textarea id="msg-input" class="msg-input" rows="4" spellcheck="false"
+      placeholder="Congratulations! You have won ₹25,00,000. Click this link immediately to claim your prize."></textarea>
+    <div class="input-meta mono"><span id="char-count">0 / 500</span><span>MONO RENDER · RAW TEXT</span></div>
+
+    <div class="samples">
+      <span class="samples-label mono">TRY A SAMPLE</span>
+      <button class="chip" data-sample="scam">Scam sample</button>
+      <button class="chip" data-sample="suspicious">Suspicious sample</button>
+      <button class="chip" data-sample="safe">Safe sample</button>
+    </div>
+
+    <div class="analyze-actions">
+      <button id="btn-analyze" class="btn-primary" type="button">
+        <svg class="btn-ico" aria-hidden="true"><use href="#icon-scan"/></svg>
+        Analyze Message
+      </button>
+      <button id="btn-clear" class="btn-ghost" type="button">Clear</button>
+    </div>
+
+    <div class="scan-zone">
+      <div class="scan-line" id="scan-line" aria-hidden="true"><span class="scan-sweep"></span></div>
+      <div class="scan-status mono" id="scan-status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 VERDICTS ============ -->
+<section id="verdicts" class="sec">
+  <div class="sec-head">
+    <div class="eyebrow mono">04 / THE VERDICT</div>
+    <h2 class="sec-title">Three states, one system</h2>
+    <p class="sec-sub">The risk gauge is the face of the product. Colour, score, headline and evidence always move together — machine output translated into human understanding.</p>
+  </div>
+
+  <div class="verdict-layout">
+    <!-- Live panel -->
+    <div class="card verdict-card" id="verdict-panel" data-tone="scam">
+      <div class="preview-switch" role="tablist" aria-label="Verdict state">
+        <button class="pbtn active" data-preview="auto" type="button">Analyzed</button>
+        <button class="pbtn" data-preview="scam" type="button">Scam</button>
+        <button class="pbtn" data-preview="suspicious" type="button">Suspicious</button>
+        <button class="pbtn" data-preview="safe" type="button">Safe</button>
+      </div>
+      <div class="mono eyebrow" id="v-eyebrow">ANALYSIS COMPLETE</div>
+      <div class="gauge lg scam" data-score="94" id="v-gauge">
+        <svg viewBox="0 0 200 200" class="gauge-svg" aria-hidden="true">
+          <circle class="gauge-track" cx="100" cy="100" r="78"/>
+          <circle class="gauge-fill" cx="100" cy="100" r="78"/>
+        </svg>
+        <div class="gauge-center">
+          <div class="gauge-num mono">0%</div>
+          <div class="gauge-cap">RISK SCORE</div>
+        </div>
+      </div>
+      <div class="tier-scale" id="v-tier" data-tone="scam" role="img" aria-label="Risk tier: Scam">
+        <div class="tier-track" aria-hidden="true">
+          <span class="tier-seg safe"></span>
+          <span class="tier-seg warn"></span>
+          <span class="tier-seg scam"></span>
+        </div>
+        <div class="tier-marker" id="v-tier-marker" aria-hidden="true" style="left:2%"></div>
+        <div class="tier-labels" aria-hidden="true"><span>SAFE</span><span>SUSPICIOUS</span><span>SCAM</span></div>
+      </div>
+      <div class="verdict-hl scam" id="v-headline" aria-live="polite">
+        <svg class="hl-icon" aria-hidden="true"><use href="#icon-shield-ex"/></svg>
+        <span class="verdict-label">SCAM DETECTED</span>
+      </div>
+      <div class="warn-card" id="v-warnings" aria-live="polite">
+        <div class="warn-title mono">WARNING SIGNS</div>
+        <ul class="warn-list" id="v-list">
+          <li><svg class="row-check" aria-hidden="true"><use href="#icon-shield-ex"/></svg><span>Unrealistic reward</span></li>
+          <li><svg class="row-check" aria-hidden="true"><use href="#icon-shield-ex"/></svg><span>Urgency detected</span></li>
+          <li><svg class="row-check" aria-hidden="true"><use href="#icon-shield-ex"/></svg><span>Suspicious link</span></li>
+          <li><svg class="row-check" aria-hidden="true"><use href="#icon-shield-ex"/></svg><span>Prize / lottery language</span></li>
+          <li><svg class="row-check" aria-hidden="true"><use href="#icon-shield-ex"/></svg><span>Request for immediate action</span></li>
+        </ul>
+      </div>
+      <div class="consensus mono" id="v-consensus" aria-live="polite">MODEL CONSENSUS · XGBOOST · CONFIDENCE 0.94</div>
+      <p class="footnote">This is a confidence estimate, not a guarantee. When in doubt, verify directly with the sender through an official channel.</p>
+    </div>
+
+    <!-- State reference -->
+    <aside class="state-ref" aria-label="All verdict states at a glance">
+      <div class="card state-card scam" data-preview-card="scam">
+        <div class="state-head"><svg class="state-ico"><use href="#icon-shield-ex"/></svg><span class="state-name">SCAM</span><span class="mono state-score">94%</span></div>
+        <p class="state-line">Unrealistic reward · urgency · suspicious link · lottery language · immediate action</p>
+      </div>
+      <div class="card state-card warn" data-preview-card="suspicious">
+        <div class="state-head"><svg class="state-ico"><use href="#icon-warn"/></svg><span class="state-name">SUSPICIOUS</span><span class="mono state-score">57%</span></div>
+        <p class="state-line">Promotional urgency · unfamiliar offer language</p>
+      </div>
+      <div class="card state-card safe" data-preview-card="safe">
+        <div class="state-head"><svg class="state-ico"><use href="#icon-check-c"/></svg><span class="state-name">SAFE</span><span class="mono state-score">6%</span></div>
+        <p class="state-line">No fraud indicators detected.</p>
+      </div>
+      <p class="caption">The same gauge, checklist and tone in all three tiers — colour is a verdict, never decoration.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 05 DASHBOARD ============ -->
+<section id="dashboard" class="sec">
+  <div class="dash-head">
+    <div>
+      <div class="eyebrow mono">05 / ANALYTICS</div>
+      <h2 class="sec-title">Detection Overview</h2>
+      <div class="dash-live mono"><span class="live-dot"></span>SYSTEM MONITORING · UPDATED JUST NOW</div>
+    </div>
+    <button class="date-pill mono" type="button">LAST 7 DAYS <span class="caret">▾</span></button>
+  </div>
+
+  <div class="stat-row">
+    <div class="card stat-card">
+      <div class="stat-label">MESSAGES ANALYZED</div>
+      <div class="stat-num mono">1,248</div>
+      <div class="stat-trend cyan"><svg class="trend-ico" aria-hidden="true"><use href="#icon-trend-up"/></svg> 12.4% vs prev. week</div>
+      <svg class="spark cyan" viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true">
+        <polyline points="0,28 12,24 22,26 34,19 46,21 58,14 70,16 82,9 94,11 100,6" fill="none"/>
+      </svg>
+    </div>
+    <div class="card stat-card">
+      <div class="stat-label">DETECTION ACCURACY</div>
+      <div class="stat-num mono emerald">96.4%</div>
+      <div class="stat-trend emerald"><svg class="trend-ico" aria-hidden="true"><use href="#icon-trend-up"/></svg> 1.2% vs prev. week</div>
+      <svg class="spark emerald" viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true">
+        <polyline points="0,26 12,25 22,23 34,22 46,19 58,18 70,15 82,14 94,10 100,8" fill="none"/>
+      </svg>
+    </div>
+    <div class="card stat-card">
+      <div class="stat-label">SCAMS BLOCKED</div>
+      <div class="stat-num mono coral">230</div>
+      <div class="stat-trend coral"><svg class="trend-ico" aria-hidden="true"><use href="#icon-trend-up"/></svg> 8 blocks today</div>
+      <svg class="spark coral" viewBox="0 0 100 32" preserveAspectRatio="none" aria-hidden="true">
+        <polyline points="0,30 12,27 22,28 34,22 46,24 58,18 70,20 82,13 94,15 100,9" fill="none"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="dash-grid">
+    <div class="card">
+      <div class="card-label mono">CLASSIFICATION BREAKDOWN</div>
+      <div class="donut-wrap">
+        <div class="donut-holder">
+          <div class="donut" role="img" aria-label="Safe 732, Suspicious 286, Scam 230"></div>
+          <span class="donut-total mono">1,248</span>
+        </div>
+        <div class="donut-legend">
+          <div class="legend-row"><span class="dot safe"></span>Safe <span class="mono lcount">732</span></div>
+          <div class="legend-row"><span class="dot warn"></span>Suspicious <span class="mono lcount">286</span></div>
+          <div class="legend-row"><span class="dot scam"></span>Scam <span class="mono lcount">230</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-label mono">MODEL PERFORMANCE</div>
+      <div class="model-list">
+        <div class="model-row">
+          <div class="model-name">Logistic Regression</div>
+          <div class="model-bar"><span class="model-fill" style="--w:89%"></span></div>
+          <div class="mono model-val">0.89</div>
+        </div>
+        <div class="model-row">
+          <div class="model-name">Naive Bayes</div>
+          <div class="model-bar"><span class="model-fill" style="--w:91%"></span></div>
+          <div class="mono model-val">0.91</div>
+        </div>
+        <div class="model-row">
+          <div class="model-name">SVM</div>
+          <div class="model-bar"><span class="model-fill" style="--w:93%"></span></div>
+          <div class="mono model-val">0.93</div>
+        </div>
+        <div class="model-row">
+          <div class="model-name">Random Forest</div>
+          <div class="model-bar"><span class="model-fill" style="--w:95%"></span></div>
+          <div class="mono model-val">0.95</div>
+        </div>
+        <div class="model-row best">
+          <div class="model-name">XGBoost <span class="best-badge mono">BEST MODEL</span></div>
+          <div class="model-bar"><span class="model-fill" style="--w:97%"></span></div>
+          <div class="mono model-val accent">0.97</div>
+        </div>
+      </div>
+      <p class="caption">Automatic model selection — the strongest performer is chosen for every verdict.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 ARCHITECTURE ============ -->
+<section id="architecture" class="sec">
+  <div class="sec-head center">
+    <div class="eyebrow mono">06 / SYSTEM ARCHITECTURE</div>
+    <h2 class="sec-title">From raw message to human answer</h2>
+    <p class="sec-sub">A single-accent engineering diagram: one cyan connector, consistent radii, colour appearing only where the classification branches.</p>
+  </div>
+
+  <div class="arch-canvas">
+  <div class="arch-fig mono">FIG. 05 · PROCESSING PIPELINE</div>
+  <div class="pipeline">
+    <div class="p-box user">
+      <div class="p-step mono">01 · INPUT</div>
+      <svg class="p-ico"><use href="#icon-phone"/></svg>
+      <div class="p-name">User Message</div>
+      <div class="p-sub mono">SMS · EMAIL · WHATSAPP</div>
+    </div>
+
+    <svg class="p-conn" viewBox="0 0 40 52" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M20 0 V40" class="p-line"/>
+      <path d="M14 40 L20 50 L26 40" class="p-line" fill="none"/>
+    </svg>
+
+    <div class="p-box">
+      <div class="p-step mono">02 · CLEAN &amp; TOKENIZE</div>
+      <div class="p-name">Text Preprocessing</div>
+      <div class="p-sub mono">lowercase · clean · tokenize · lemmatize</div>
+    </div>
+
+    <svg class="p-conn" viewBox="0 0 40 52" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M20 0 V40" class="p-line"/>
+      <path d="M14 40 L20 50 L26 40" class="p-line" fill="none"/>
+    </svg>
+
+    <div class="p-box">
+      <div class="p-step mono">03 · FEATURES</div>
+      <div class="p-name">Feature Extraction</div>
+      <div class="p-sub mono">TF-IDF · URL detection · urgency signals</div>
+    </div>
+
+    <svg class="p-conn" viewBox="0 0 40 52" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M20 0 V40" class="p-line"/>
+      <path d="M14 40 L20 50 L26 40" class="p-line" fill="none"/>
+    </svg>
+
+    <div class="p-box wide">
+      <div class="p-step mono">04 · ENSEMBLE</div>
+      <div class="p-name">ML Classification</div>
+      <div class="p-sub mono">ensemble of 5 models · majority vote</div>
+    </div>
+
+    <div class="p-branch">
+      <svg class="p-fan" viewBox="0 0 320 44" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M160 0 L160 22 M160 22 L42 44 M160 22 L160 44 M160 22 L278 44" class="p-line"/>
+      </svg>
+      <div class="p-pills">
+        <div class="p-pill safe"><svg class="p-pill-ico"><use href="#icon-check-c"/></svg>Safe</div>
+        <div class="p-pill warn"><svg class="p-pill-ico"><use href="#icon-warn"/></svg>Suspicious</div>
+        <div class="p-pill scam"><svg class="p-pill-ico"><use href="#icon-shield-ex"/></svg>Scam</div>
+      </div>
+      <svg class="p-fan" viewBox="0 0 320 44" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M42 0 L160 22 M160 22 L160 44 M160 22 L278 0" class="p-line"/>
+      </svg>
+    </div>
+
+    <div class="p-box out">
+      <div class="p-step mono">05 · OUTPUT</div>
+      <div class="p-out-icos">
+        <svg class="p-ico"><use href="#icon-gauge"/></svg>
+        <svg class="p-ico"><use href="#icon-list"/></svg>
+      </div>
+      <div class="p-name">Risk Score + Explanation</div>
+      <div class="p-sub mono">percentage · reasons · plain language</div>
+    </div>
+  </div>
+  </div>
+
+  <div class="arch-note card">
+    <span class="mono arch-tag">DESIGN RULES</span>
+    <span class="arch-text">One accent for flow · white labels · verdict colour appears only at the branch · consistent line weight &amp; corner radius.</span>
+  </div>
+</section>
+
+<!-- ============ 07 APP ICON ============ -->
+<section id="icon" class="sec">
+  <div class="sec-head center">
+    <div class="eyebrow mono">07 / APP ICON & FAVICON</div>
+    <h2 class="sec-title">One shape, two states</h2>
+    <p class="sec-sub">A single confident shield, legible down to a favicon. Cyan is the calm default; coral is reserved for notifications and alerts.</p>
+  </div>
+
+  <div class="icon-show">
+    <div class="icon-card">
+      <div class="app-icon cyan">
+        <svg class="app-icon-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#shield-mark"/></svg>
+      </div>
+      <div class="icon-label">DEFAULT · CALM STATE</div>
+      <div class="mono icon-hex">#3FD6C6 on #0B1220</div>
+      <div class="icon-exports">
+        <button class="chip icon-export" data-tone="cyan" data-fmt="svg" type="button">SVG</button>
+        <button class="chip icon-export" data-tone="cyan" data-fmt="png" type="button">PNG 1024</button>
+      </div>
+    </div>
+    <div class="icon-card">
+      <div class="app-icon alert">
+        <svg class="app-icon-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#shield-mark"/></svg>
+      </div>
+      <div class="icon-label">ALERT · NOTIFICATION</div>
+      <div class="mono icon-hex">#E15252 on #0B1220</div>
+      <div class="icon-exports">
+        <button class="chip icon-export" data-tone="alert" data-fmt="svg" type="button">SVG</button>
+        <button class="chip icon-export" data-tone="alert" data-fmt="png" type="button">PNG 1024</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="size-row">
+    <div class="size-item"><span class="app-icon sm cyan" style="width:16px;height:16px;border-radius:4px"><svg viewBox="0 0 32 32"><use href="#shield-mark"/></svg></span><span class="mono size-lbl">16px</span></div>
+    <div class="size-item"><span class="app-icon sm cyan" style="width:32px;height:32px;border-radius:7px"><svg viewBox="0 0 32 32"><use href="#shield-mark"/></svg></span><span class="mono size-lbl">32px</span></div>
+    <div class="size-item"><span class="app-icon sm cyan" style="width:48px;height:48px;border-radius:11px"><svg viewBox="0 0 32 32"><use href="#shield-mark"/></svg></span><span class="mono size-lbl">48px</span></div>
+    <div class="size-item"><span class="app-icon sm cyan" style="width:64px;height:64px;border-radius:14px"><svg viewBox="0 0 32 32"><use href="#shield-mark"/></svg></span><span class="mono size-lbl">64px</span></div>
+    <div class="size-item"><span class="app-icon sm cyan" style="width:128px;height:128px;border-radius:28px"><svg viewBox="0 0 32 32"><use href="#shield-mark"/></svg></span><span class="mono size-lbl">128px</span></div>
+    <div class="size-item"><span class="app-icon sm alert" style="width:180px;height:180px;border-radius:40px"><svg viewBox="0 0 32 32"><use href="#shield-mark"/></svg></span><span class="mono size-lbl">180px · alert</span></div>
+  </div>
+
+  <div class="icon-context">
+    <div class="ctx-item">
+      <span class="ctx-label mono">IN THE BROWSER</span>
+      <div class="ctx-tab">
+        <svg class="ctx-fav" viewBox="0 0 32 32" aria-hidden="true"><use href="#shield-mark"/></svg>
+        <span>scamshield.ai</span>
+        <span class="ctx-tab-x" aria-hidden="true">✕</span>
+      </div>
+    </div>
+    <div class="ctx-item">
+      <span class="ctx-label mono">ON THE HOME SCREEN</span>
+      <div class="ctx-dock">
+        <span class="app-icon sm cyan"><svg viewBox="0 0 32 32"><use href="#shield-mark"/></svg></span>
+        <span class="ctx-dock-name">ScamShield AI</span>
+      </div>
+    </div>
+  </div>
+  <p class="caption center">No text, no noise, no drop shadows — geometry alone. Recognisable at a glance on any home screen.</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <span class="brand">
+      <svg class="brand-mark sm" aria-hidden="true"><use href="#shield-mark"/></svg>
+      <span class="brand-word">ScamShield<span class="ai">AI</span></span>
+    </span>
+    <span class="mono foot-meta">CONCEPT MOCKUP DECK · HTML / CSS / JS · DESIGN SYSTEM v1.0</span>
+  </div>
+</footer>
+
+<!-- ============ PRESENT MODE (aspect-ratio slides) ============ -->
+<div class="present-overlay" id="present-overlay" hidden>
+  <div class="present-bar top">
+    <span class="present-brand mono"><svg class="brand-mark sm" aria-hidden="true"><use href="#shield-mark"/></svg> SCAMSHIELD AI</span>
+    <span class="present-title" id="present-title">Landing</span>
+    <span class="present-ratio mono" id="present-ratio">16:9 · PITCH DECK SLIDE</span>
+    <button class="present-x" id="present-close" type="button" aria-label="Exit presentation">✕</button>
+  </div>
+  <div class="present-stage">
+    <div class="present-frame" id="present-frame" style="--ratio: 16/9"></div>
+  </div>
+  <div class="present-bar bottom">
+    <button class="chip" id="present-prev" type="button">← Prev</button>
+    <span class="present-counter mono" id="present-counter">1 / 7</span>
+    <button class="chip" id="present-next" type="button">Next →</button>
+    <span class="present-hint mono">← → NAVIGATE · ESC EXIT</span>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
